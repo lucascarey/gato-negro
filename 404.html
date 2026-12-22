@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página no encontrada | Gato Negro</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Roboto+Mono:wght@400;500&display=swap">
+<style>
+:root{--white:#FFFFFF;--black:#111111;--display:"Bungee","Arial Black",Impact,sans-serif;--mono:"Roboto Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{min-height:100svh;background:var(--white);color:var(--black);font-family:var(--mono);line-height:1.65;display:flex;overflow-x:hidden;position:relative}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+body::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,rgba(17,17,17,.42) 1.4px,transparent 1.9px),radial-gradient(circle,rgba(17,17,17,.42) 1px,transparent 1.5px);background-size:260px 230px;background-position:20px 40px,140px 150px}
+main{position:relative;z-index:1;margin:auto;width:100%;max-width:1000px;padding:48px clamp(20px,5vw,64px) 0;display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,72px);align-items:end}
+img{display:block;width:clamp(120px,22vw,220px);height:auto;align-self:end}
+.text{display:grid;gap:20px;justify-items:start;padding-bottom:clamp(48px,10vh,120px)}
+h1{margin:0;font:400 clamp(4rem,3rem + 8vw,9rem)/.95 var(--display)}
+h1 span{display:inline-block}
+p{margin:0;max-width:40ch;font-size:clamp(.95rem,.9rem + .3vw,1.15rem)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+a.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border:2px solid var(--black);font:500 .78rem/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--black);transition:transform .25s,background .2s,color .2s}
+a.btn:hover{transform:translateY(-3px);background:var(--black);color:var(--white)}
+a.main{background:var(--black);color:var(--white)}
+@media (max-width:640px){main{grid-template-columns:1fr}img{order:2;justify-self:center}.text{padding-bottom:16px}}
+@media (prefers-reduced-motion:reduce){a.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <img src="/img/gato-flaco.webp" width="412" height="830" alt="">
+  <div class="text">
+    <h1 aria-label="404"><span style="transform:rotate(-6deg)">4</span><span style="transform:rotate(4deg) translateY(.06em)">0</span><span style="transform:rotate(-3deg) scale(1.06)">4</span></h1>
+    <p>Esta página se nos escapó. Puede que el enlace esté mal escrito o que la hayamos sacado.</p>
+    <div class="actions">
+      <a class="btn main" href="/">Volver al inicio</a>
+      <a class="btn" href="https://wa.me/5491137714113?text=Hola%2C%20Gato%20Negro.%20Vi%20la%20web%20y%20quiero%20charlar%20sobre%20un%20proyecto.%20Mi%20negocio%20es%3A%20" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
